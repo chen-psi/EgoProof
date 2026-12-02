@@ -1,0 +1,1 @@
+../baselines/attention/scripts/egoproof_frame_manifest.py

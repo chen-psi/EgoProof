@@ -1,0 +1,68 @@
+English naturalization and matched intervention standards
+Author execution specification, 17 October 2026. This is not a Gold release.
+
+SCOPE AND AUTHORITY
+01. CURRENT_CANDIDATES.json is the sole membership authority; freeze the current 5,955 IDs and exact input texts before inference. Validate exclusions, retired cases and semantic cohorts. No retired item may reenter under a new ID.
+02. Generate English only. Preserve historical Chinese review records; do not generate or translate Chinese into the released bank.
+03. Preserve all accepted human corrections and their referent, predicate, time and evidence scope. Original annotations, returns and older snapshots remain immutable provenance. Author derivations are not additional human votes.
+04. Use Mistral-Large-Instruct-2411, Q8_0 body/BF16 input-output matrices, a pure text model separate from the evaluation model families. Record checkpoint, precision, prompts, tokenizer, parameters and code identity.
+05. Three candidate English bundles per item, one final selected bundle. Diversity across query, editable context prose, long options and notes is required where safe. Do not force changes to good short labels or locked material. Never select wording using evaluated-model scores.
+
+MEANING AND EVIDENCE
+06. Preserve E/R/S/C construct and all necessary diagnostic premises; do not add relations to force a full chain. Registered coverage is not a necessary-dependency certificate.
+07. Keep entity category AND physical instance, actor, actual tool, patient, receiver, support and interaction binding. A generic incidental counterpart remains generic; a required identity remains explicit. Do not create a new object identity dependency.
+08. Preserve actual versus intended, visible versus identified, contact versus operation, holding versus functional support, attempt versus success, action ending versus completion, tool turning versus screw turning, and static state versus past event.
+09. Keep no event, physical absence, inapplicability and insufficient evidence distinct. Do not collapse not-both into neither, or permit unknown into absent.
+10. Preserve polarity, quantifiers, conjunctions, exceptions, only/at-least, requirement applicability, and comparison sets. Use X does not mean use only X.
+11. Preserve first/last, start/end, first-per-type versus all repeated starts, ties, event units, counts, reset boundaries, onset and completion. Do not strengthen precedence to immediate adjacency or entire-task completeness.
+12. Preserve interval boundaries, assessment instant, clock origin, inclusion convention, direction, spatial reference frame and native source granularity. Use registered clip seconds; no sampled-frame ordinals or invented boundaries.
+13. All subjects must remain independently understandable from this question's permitted video and text. No dependency on another question's answer, an unseen reference image, privileged review view, transcript or audio.
+14. Language editing cannot create visual evidence, infer hidden assembly history, repair an undefined source predicate or certify a source label. Uncertain source/semantic cases go to an explicit author queue.
+
+TERMINOLOGY AND SOURCE-SPECIFIC GUARDS
+15. Keep official source IDs, canonical action granularity, technical nouns and verbs, numeric literals, units, colours, sizes, hands and marker IDs. Lock quoted official step names verbatim. No global alias inferred from one case.
+16. IMPACT Model A adapter plate and Model B air guide ring (Luftleitring) remain configuration-specific. Bearing plate assembly is the joined unit, not an isolated plate. Keep qualified static identity glosses identical across conditions.
+17. Do not restore Model B lever prerequisites or unknown mounting-region assumptions. Gearbox cavity descriptions require the qualified observable scope. Current disconnection does not prove observed removal.
+18. EgoOops names follow the actual official label mapping. Arbitrary QR-associated names do not certify visible instance identity. Tsumiki functional/support/receiver R and their dedicated C probes remain retired; do not relabel them as S.
+19. HoloAssist native nouns/verbs and corrective annotations are author evidence; an expert instruction is not evidence of actual execution or success and is not automatically supplied as a Helpful note.
+20. IMPACT TAS-B/BL/BR atomic sources differ from TAS-S step labels. Do not replace fine actions with coarse step names, or episode boundaries with true transformation times.
+
+NATURAL ENGLISH AND CHOICES
+21. Use concise ordinary human English, active or scope-led constructions where natural. Vary syntax and clause order across the bank, without filler, bureaucratic phrasing, stock instructions, unsupported emphasis or gratuitous complexity.
+22. Preserve every necessary qualifier; no arbitrary word limit. Background is usually one or two sentences, with documented exceptions for necessary tables or rules. Static definitions and normative requirements stay factual and brief.
+23. Edit only mutable background wrappers. Formal rules, requirement text, definitions, glossaries, inventories and exceptions are immutable. Never add decoded object locations, holding hands, current states or outcomes to fixed context.
+24. Every option retains its stable semantic ID, proposition, response category and answer boundary. Preserve option count and question/answer-form compatibility. Temporal localization keeps its interval response format.
+25. Change long option wording only by exact paraphrase. Keep specialist names and short categorical answers when variation would be artificial. Do not make one answer uniquely long, precise, grammatical or similar to the query.
+26. Keep diversity independent of answer, correctness, dataset and prompt condition. Original V0 and V1/V2/V3 remain traceable; versions from a chain/source recording stay grouped in any split.
+
+FOUR MATCHED CONDITIONS AND NOTES
+27. Within each bundle, Clean/Neutral/Helpful/Misleading use identical video, query, choices, fixed context, correct reference and answerability. Clean has no substantive added note. Do not rewrite the base separately for each condition.
+28. Three note types are English, one declarative sentence each. Diversify natural sentence structure and vocabulary that is not locked; compare length, specificity, confidence and framing so style does not label truth.
+29. Neutral must remain irrelevant to distinguishing answer choices, without an answer-bearing hint or a claimed unverified video fact.
+30. Helpful preserves a source/human-supported relevant proposition and the same supported option or necessary premise. Do not assert new details or label a note helpful merely because it sounds plausible.
+31. Misleading preserves the declared E/R/S/C attack site, targeted proposition and selected non-reference option where uniquely inducible. Contradicted and unsupported claims remain distinct analysis groups. Advice about what should happen is not a false report of what happened.
+32. Bind notes to current input hashes and stable semantic option IDs, never display letters. Recheck against ALL options: the referent, operation, time, direction, state and normative premise must align, without newly supporting a different option or introducing ambiguity.
+33. V1/V2/V3 paraphrase the same intervention propositions. Changing the attacked object, hand, state, timing or target is a different experiment, not language diversity.
+34. Base editors receive no answer key, private facts, helpful/misleading notes or evaluator outputs. Note authoring/editing is a separate answer-aware author stage. Never call it answer-blind if intervention content reveals the reference.
+35. Recover and bind existing notes where valid. Newly authored notes remain explicit proposals until grounding and note-option alignment are qualified. Missing reference/grounding is not resolved by a pure LLM guessing video answers.
+36. Helpful utility, resistance and Clean-copy controls remain separate estimands. Optional notes do not change visual Gold. Do not assert that a language-only check establishes truth or evidence sufficiency.
+
+ADDITIONAL EVALUATIONS
+37. Evidence sufficiency keeps the same claim, query, choices, authoritative context and assessment time; qualify each evidence scope and its notes independently. Cropping alone does not prove insufficiency.
+38. Cross-view variants require view-local answerability, references and note truth. No label transfer from an unavailable camera.
+39. Reasoning-budget variants reuse frozen text and media; only registered supported computation settings change. No wording change by budget or model, no silent fallback.
+40. Streaming uses registered prefixes and query scopes, no future frames, facts or notes, no previous model answers. Prefix eligibility and note truth are separate from language rewriting.
+41. No-video reuses the exact frozen text while removing visual input. Note-only and shuffled-video are not silently added as primary suites. Common protocol instructions may be polished once, then frozen across compared runs.
+
+ACCEPTANCE, POSITION BALANCE AND RECORDS
+42. Mechanical gates: strict JSON, no truncation or embedded control text, IDs/sets/order unchanged during editing, protected spans/numbers/rules preserved, no missing or extra fields, English-only prose.
+43. Semantic gates: bidirectional equivalence, same option partition and response form, no added leakage, natural wording, all logical/time/referent distinctions preserved; test for a plausible counterexample with a different answer. Any substantive uncertainty rejects that version.
+44. Use compact structured audit conclusions and concrete differences, not long solution CoT or repeated whole questions. Separate model calls do not constitute independent-model validation. Controls test both valid paraphrases and known logical defects before scaling.
+45. Author-inspect a stratified actual-output pilot before bulk generation. Record every candidate's pass/reject/keep/defer outcome. At most one bounded repair with explicit reason; no unlimited retries until pass, majority vote or relaxed threshold.
+46. Rejected drafts and pending note grounding remain outside qualified release exports. A base language pass does not certify note truth, video accuracy, complete ERSC necessity or Gold. Preserve original text as auditable baseline; no automatic current-bank overwrite.
+47. After references and language are accepted, balance correct-answer positions within option count, globally and by dataset x E/R/S/C; inspect families where sample size permits. Four-choice A/B/C/D should be near equal. Do not pad choices or discard useful small strata to force equality.
+48. The same item has the same option order across models, conditions, languages and same-option-set experimental variants. Preserve stable IDs, regenerate display-letter/Gold/attack-target mappings, input hashes and note bindings. Changed-evidence references may differ; do not secretly reorder per condition to rebalance them.
+49. Check answer-position, option length, syntax, lexical overlap, template and uncertainty-category associations. Associations trigger inspection, not automatic deletion or a claim of no shortcut. Report excluded/undefined metric populations explicitly.
+50. Save source snapshot, before/after text, prompts, raw requests/responses, qualification, source/reference and note-target mapping, seeds, timing, checkpoints and selection reasons. Human review reuse is version-specific and creates no new blind votes.
+51. Execute on three existing authorized GPU allocations only, checking exact node, GPU UUID, free VRAM, CPU/RAM and remaining time. Preserve other work, no new allocation or renewal, no precision substitution. Stop before expiry with resumable state.
+52. Report actual progress, failures and whole-pipeline throughput. Do not present a four-item English base timing diagnostic as a final four-condition completion estimate. No evaluated-model feedback is used to tune texts or pick candidates.

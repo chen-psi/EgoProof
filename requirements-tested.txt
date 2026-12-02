@@ -1,0 +1,26 @@
+# Versions the results in results/main_table.csv were produced with (Python 3.12, Linux).
+# The dependencies in pyproject.toml are looser; install this file to reproduce the setup:
+#
+#   pip install -r requirements-tested.txt && pip install -e . --no-deps
+#
+# It covers the vLLM server, the client and scoring code, and the Hugging Face executor.
+# The API models (Gemini, GPT) and the native VideoLLaMA3 runs used their own clients and
+# are not described here.
+
+# Scoring
+numpy==2.3.5
+
+# Model server
+vllm==0.31.0
+
+# Client and media handling ([run], [markers])
+openai==3.26.0
+opencv-python-headless==5.0.0.93
+pillow==12.3.0
+zxing-cpp==3.1.1
+
+# Hugging Face executor ([hf]); transformers is the version vLLM 0.31.0 installs
+torch==2.13.0
+transformers==5.17.0
+torchcodec==0.17.0
+xgrammar==0.2.7
